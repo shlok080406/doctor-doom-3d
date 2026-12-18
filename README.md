@@ -2,7 +2,7 @@
 
 An interactive 3D particle typography sculpture of Doctor Doom built with **Three.js**, **GLSL Shaders**, **Web Audio API**, and **MediaPipe GPU Hand Tracking**.
 
-**Live Demo:** [victor-doom.netlify.app](https://netlify.app)
+**Live Demo:** [victor-doom.victor-doom.netlify.app](https://victor-doom.netlify.app)
 
 ## Features
 - **35,000 Dynamic Typography Particles:** Sampled directly onto a 3D `.glb` mesh with custom GLSL vertex/fragment shaders and real-time rim lighting.
